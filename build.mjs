@@ -9,7 +9,16 @@ import { join } from "node:path";
 const root = process.cwd();
 const dist = join(root, "dist");
 
-const entries = ["index.html", "styles.css", "script.js", "public"];
+const entries = [
+  "index.html",
+  "styles.css",
+  "script.js",
+  "public",
+  "favicon.svg",
+  "favicon.ico",
+  "favicon-32.png",
+  "apple-touch-icon.png",
+];
 
 await rm(dist, { recursive: true, force: true });
 await mkdir(dist, { recursive: true });
