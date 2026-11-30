@@ -1,0 +1,6 @@
+doc
+.reference-preview
+.DS_Store
+.git
+node_modules
+dist
